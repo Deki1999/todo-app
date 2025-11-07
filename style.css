@@ -22,3 +22,12 @@ li.done .text { text-decoration: line-through; opacity:.6; }
 .item-btn:hover { background:#374151; }
 
 .meta { display:flex; justify-content:space-between; align-items:center; margin-top:12px; }
+.editing { background:#0b1220; }
+.editing input[type="text"] {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border:1px solid #334155;
+  background:#0b1220;
+  color:#e2e8f0;
+}
