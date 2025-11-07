@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>To-Do</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Moja To-Do lista</h1>
+
+    <form id="form">
+      <input id="input" placeholder="Dodaj zadatak..." autofocus />
+      <button>Dodaj</button>
+    </form>
+
+    <div class="filters">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="active">Active</button>
+      <button data-filter="done">Done</button>
+    </div>
+
+    <ul id="list"></ul>
+
+    <div class="meta">
+      <span id="count">0 zadataka</span>
+      <button id="clearDone">Obriši završene</button>
+    </div>
+  </div>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>
